@@ -18,7 +18,7 @@ Sebuah bidak kuda diletakkan pada sebarang kotak papan catur **8 × 8**, lalu be
 
 Tugasnya adalah membuat program yang menyelesaikan kedua jenis tour tersebut dan **menunjukkan rute perjalanannya** secara bergambar.
 
-![Rute closed tour 8 x 8](img/tour_closed.png)
+![Rute closed tour 8 x 8] (<img width="775" height="560" alt="image" src="https://github.com/user-attachments/assets/37daa35b-8b28-4215-80b6-929d7e8e8982" />)
 
 Gambar di atas adalah keluaran program untuk closed tour dari kotak `a8`. Titik hitam adalah kotak awal (hijau), garis hitam adalah lompatan kuda, panah menunjukkan lompatan terakhir, dan garis merah putus-putus adalah lompatan penutup kembali ke kotak awal. Angka kecil pada tiap kotak adalah urutan kunjungannya.
 
@@ -122,8 +122,9 @@ python knight_tour.py --start a8 --seed 3            # rute lain
 python knight_tour.py --closed --all-starts          # uji semua 64 kotak awal
 ```
 
-![Tampilan GUI](img/gui.png)
-![Tampilan rute open tour](img/tour_open.png)
+![Tampilan GUI](<img width="685" height="649" alt="image" src="https://github.com/user-attachments/assets/28dfcca2-922e-47a6-9cdc-bca972058ec0" />)
+![Tampilan rute open tour](<img width="692" height="655" alt="image" src="https://github.com/user-attachments/assets/1634a99f-9fca-47f8-bb6d-5a3ccc1b0e77" />)
+![Tampilan rute closed tour](<img width="688" height="650" alt="image" src="https://github.com/user-attachments/assets/745c5b89-6dcf-4d4c-8628-38c4a0247894" />)
 
 ## 6. Struktur Kode
 
