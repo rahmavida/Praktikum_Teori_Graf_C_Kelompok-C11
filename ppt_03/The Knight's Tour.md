@@ -122,9 +122,14 @@ python knight_tour.py --start a8 --seed 3            # rute lain
 python knight_tour.py --closed --all-starts          # uji semua 64 kotak awal
 ```
 
-![Tampilan GUI] (<img width="685" height="649" alt="image" src="https://github.com/user-attachments/assets/28dfcca2-922e-47a6-9cdc-bca972058ec0" />)
-![Tampilan rute open tour] (<img width="692" height="655" alt="image" src="https://github.com/user-attachments/assets/1634a99f-9fca-47f8-bb6d-5a3ccc1b0e77" />)
-![Tampilan rute closed tour] (<img width="688" height="650" alt="image" src="https://github.com/user-attachments/assets/745c5b89-6dcf-4d4c-8628-38c4a0247894" />)
+![Tampilan GUI] 
+(<img width="685" height="649" alt="image" src="https://github.com/user-attachments/assets/28dfcca2-922e-47a6-9cdc-bca972058ec0" />)
+
+![Tampilan rute open tour] 
+(<img width="692" height="655" alt="image" src="https://github.com/user-attachments/assets/1634a99f-9fca-47f8-bb6d-5a3ccc1b0e77" />)
+
+![Tampilan rute closed tour]
+(<img width="688" height="650" alt="image" src="https://github.com/user-attachments/assets/745c5b89-6dcf-4d4c-8628-38c4a0247894" />)
 
 ## 6. Struktur Kode
 
